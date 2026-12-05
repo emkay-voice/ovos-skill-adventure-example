@@ -1,0 +1,66 @@
+{
+ "title": "O obradoiro dos elfos",
+ "names": [
+  "O obradoiro dos elfos"
+ ],
+ "about": "",
+ "intro": [
+  "É a noite de Nadal e o trineo do Papá Noel está pechado con chave. A chave está nalgún lugar do obradoiro: atópaa, ou este ano non haberá agasallos!"
+ ],
+ "win": [
+  "O cadeado do trineo ábrese, os cascabeis soan e marcha voando cara á noite estrelada. Bo Nadal!"
+ ],
+ "room.workshop.name": "obradoiro",
+ "room.workshop.names": [
+  "obradoiro",
+  "workshop"
+ ],
+ "room.workshop.description": "O obradoiro dos elfos. Hai xoguetes a medio facer por todas partes e cheira a pan de xenxibre.",
+ "room.storeroom.name": "almacén",
+ "room.storeroom.names": [
+  "almacén",
+  "storeroom"
+ ],
+ "room.storeroom.description": "Un almacén frío cheo de andeis.",
+ "room.sleigh.name": "trineo",
+ "room.sleigh.names": [
+  "trineo",
+  "sleigh"
+ ],
+ "room.sleigh.description": "O trineo do Papá Noel, cargado de agasallos.",
+ "item.torch.name": "lanterna",
+ "item.torch.names": [
+  "lanterna",
+  "torch"
+ ],
+ "item.torch.here": "Hai unha lanterna no banco de traballo.",
+ "item.torch.description": "Unha lanterna de elfo, pequena pero brillante.",
+ "item.shelf.name": "andel",
+ "item.shelf.names": [
+  "andel",
+  "shelf"
+ ],
+ "item.shelf.here": "Un andel alto está contra a parede.",
+ "item.shelf.description": "Botes de cravos, cintas e botóns.",
+ "item.key.name": "chave",
+ "item.key.names": [
+  "chave",
+  "key"
+ ],
+ "item.key.here": "Unha chave pequena dourada.",
+ "item.key.description": "Ten unha estreliña.",
+ "exit.workshop.way1.names": [],
+ "exit.workshop.way1.here": "Unha porta leva ao almacén escuro.",
+ "exit.workshop.way2.names": [],
+ "exit.workshop.way2.here": "O trineo agarda xunto ao gran portalón.",
+ "exit.storeroom.way1.names": [
+  "atrás"
+ ],
+ "exit.storeroom.way1.here": "A porta volve ao obradoiro.",
+ "say.locked_workshop_way2": "O trineo está pechado. Precisas unha chave.",
+ "say.rule_4": "Detrás dos botes de botóns atopas unha chave pequena dourada!",
+ "say.rule_5": "A chave encaixa. Clic: o trineo está aberto!",
+ "say.hint_6": "O almacén está escuro. Hai luz no obradoiro?",
+ "say.hint_7": "Mira o andel do almacén.",
+ "say.hint_8": "Usa a chave no trineo."
+}

@@ -1,0 +1,66 @@
+{
+ "title": "L'atelier des lutins",
+ "names": [
+  "L'atelier des lutins"
+ ],
+ "about": "",
+ "intro": [
+  "C'est la nuit de Noël, et le traîneau du père Noël est fermé à clé. La clé est quelque part dans l'atelier – trouve-la, sinon pas de cadeaux cette année !"
+ ],
+ "win": [
+  "Le cadenas du traîneau s'ouvre, les grelots tintent, et le voilà parti dans la nuit étoilée. Joyeux Noël !"
+ ],
+ "room.workshop.name": "atelier",
+ "room.workshop.names": [
+  "atelier",
+  "workshop"
+ ],
+ "room.workshop.description": "L'atelier des lutins. Des jouets à moitié finis partout, et ça sent le pain d'épices.",
+ "room.storeroom.name": "réserve",
+ "room.storeroom.names": [
+  "réserve",
+  "storeroom"
+ ],
+ "room.storeroom.description": "Une réserve froide pleine d'étagères.",
+ "room.sleigh.name": "traîneau",
+ "room.sleigh.names": [
+  "traîneau",
+  "sleigh"
+ ],
+ "room.sleigh.description": "Le traîneau du père Noël, chargé de cadeaux.",
+ "item.torch.name": "lampe",
+ "item.torch.names": [
+  "lampe",
+  "torch"
+ ],
+ "item.torch.here": "Une lampe est posée sur l'établi.",
+ "item.torch.description": "Une lampe de lutin, petite mais brillante.",
+ "item.shelf.name": "étagère",
+ "item.shelf.names": [
+  "étagère",
+  "shelf"
+ ],
+ "item.shelf.here": "Une grande étagère est contre le mur.",
+ "item.shelf.description": "Des bocaux de clous, de rubans et de boutons.",
+ "item.key.name": "clé",
+ "item.key.names": [
+  "clé",
+  "key"
+ ],
+ "item.key.here": "Une petite clé dorée.",
+ "item.key.description": "Il y a une minuscule étoile dessus.",
+ "exit.workshop.way1.names": [],
+ "exit.workshop.way1.here": "Une porte mène à la réserve sombre.",
+ "exit.workshop.way2.names": [],
+ "exit.workshop.way2.here": "Le traîneau attend près du grand portail.",
+ "exit.storeroom.way1.names": [
+  "retour"
+ ],
+ "exit.storeroom.way1.here": "La porte ramène à l'atelier.",
+ "say.locked_workshop_way2": "Le traîneau est fermé à clé. Il te faut une clé.",
+ "say.rule_4": "Derrière les bocaux de boutons, tu trouves une petite clé dorée !",
+ "say.rule_5": "La clé va. Clic – le traîneau est ouvert !",
+ "say.hint_6": "La réserve est sombre. Y a-t-il de la lumière dans l'atelier ?",
+ "say.hint_7": "Regarde l'étagère dans la réserve.",
+ "say.hint_8": "Utilise la clé sur le traîneau."
+}

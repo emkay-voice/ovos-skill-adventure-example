@@ -1,0 +1,66 @@
+{
+ "title": "Il laboratorio degli elfi",
+ "names": [
+  "Il laboratorio degli elfi"
+ ],
+ "about": "",
+ "intro": [
+  "È la notte di Natale e la slitta di Babbo Natale è chiusa a chiave. La chiave è da qualche parte nel laboratorio: trovala, o quest'anno niente regali!"
+ ],
+ "win": [
+  "Il lucchetto della slitta scatta, i campanelli tintinnano e via, nella notte stellata. Buon Natale!"
+ ],
+ "room.workshop.name": "laboratorio",
+ "room.workshop.names": [
+  "laboratorio",
+  "workshop"
+ ],
+ "room.workshop.description": "Il laboratorio degli elfi. Giocattoli a metà ovunque, e profumo di pan di zenzero.",
+ "room.storeroom.name": "magazzino",
+ "room.storeroom.names": [
+  "magazzino",
+  "storeroom"
+ ],
+ "room.storeroom.description": "Un magazzino freddo pieno di scaffali.",
+ "room.sleigh.name": "slitta",
+ "room.sleigh.names": [
+  "slitta",
+  "sleigh"
+ ],
+ "room.sleigh.description": "La slitta di Babbo Natale, piena di regali.",
+ "item.torch.name": "torcia",
+ "item.torch.names": [
+  "torcia",
+  "torch"
+ ],
+ "item.torch.here": "Una torcia è sul banco da lavoro.",
+ "item.torch.description": "Una torcia da elfo, piccola ma luminosa.",
+ "item.shelf.name": "scaffale",
+ "item.shelf.names": [
+  "scaffale",
+  "shelf"
+ ],
+ "item.shelf.here": "Uno scaffale alto è contro il muro.",
+ "item.shelf.description": "Barattoli di chiodi, nastri e bottoni.",
+ "item.key.name": "chiave",
+ "item.key.names": [
+  "chiave",
+  "key"
+ ],
+ "item.key.here": "Una piccola chiave d'oro.",
+ "item.key.description": "C'è una stellina sopra.",
+ "exit.workshop.way1.names": [],
+ "exit.workshop.way1.here": "Una porta porta nel magazzino buio.",
+ "exit.workshop.way2.names": [],
+ "exit.workshop.way2.here": "La slitta aspetta vicino al grande portone.",
+ "exit.storeroom.way1.names": [
+  "indietro"
+ ],
+ "exit.storeroom.way1.here": "La porta riporta al laboratorio.",
+ "say.locked_workshop_way2": "La slitta è chiusa a chiave. Ti serve una chiave.",
+ "say.rule_4": "Dietro i barattoli di bottoni trovi una piccola chiave d'oro!",
+ "say.rule_5": "La chiave entra. Clic: la slitta è aperta!",
+ "say.hint_6": "Il magazzino è buio. C'è luce nel laboratorio?",
+ "say.hint_7": "Guarda lo scaffale nel magazzino.",
+ "say.hint_8": "Usa la chiave sulla slitta."
+}

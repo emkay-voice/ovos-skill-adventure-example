@@ -1,0 +1,66 @@
+{
+ "title": "El taller dels follets",
+ "names": [
+  "El taller dels follets"
+ ],
+ "about": "",
+ "intro": [
+  "És la nit de Nadal i el trineu del Pare Noel està tancat amb clau. La clau és en algun lloc del taller: troba-la, o aquest any no hi haurà regals!"
+ ],
+ "win": [
+  "El cadenat del trineu s'obre, els cascavells sonen i se'n va volant cap a la nit estelada. Bon Nadal!"
+ ],
+ "room.workshop.name": "taller",
+ "room.workshop.names": [
+  "taller",
+  "workshop"
+ ],
+ "room.workshop.description": "El taller dels follets. Hi ha joguines a mig fer per tot arreu, i fa olor de pa de pessic.",
+ "room.storeroom.name": "magatzem",
+ "room.storeroom.names": [
+  "magatzem",
+  "storeroom"
+ ],
+ "room.storeroom.description": "Un magatzem fred ple de prestatges.",
+ "room.sleigh.name": "trineu",
+ "room.sleigh.names": [
+  "trineu",
+  "sleigh"
+ ],
+ "room.sleigh.description": "El trineu del Pare Noel, ple de regals.",
+ "item.torch.name": "llanterna",
+ "item.torch.names": [
+  "llanterna",
+  "torch"
+ ],
+ "item.torch.here": "Hi ha una llanterna sobre el banc de treball.",
+ "item.torch.description": "Una llanterna de follet, petita però brillant.",
+ "item.shelf.name": "prestatge",
+ "item.shelf.names": [
+  "prestatge",
+  "shelf"
+ ],
+ "item.shelf.here": "Un prestatge alt està contra la paret.",
+ "item.shelf.description": "Pots de claus, cintes i botons.",
+ "item.key.name": "clau",
+ "item.key.names": [
+  "clau",
+  "key"
+ ],
+ "item.key.here": "Una clau petita daurada.",
+ "item.key.description": "Hi ha una estrelleta.",
+ "exit.workshop.way1.names": [],
+ "exit.workshop.way1.here": "Una porta porta al magatzem fosc.",
+ "exit.workshop.way2.names": [],
+ "exit.workshop.way2.here": "El trineu espera al costat del gran portal.",
+ "exit.storeroom.way1.names": [
+  "enrere"
+ ],
+ "exit.storeroom.way1.here": "La porta torna al taller.",
+ "say.locked_workshop_way2": "El trineu està tancat. Necessites una clau.",
+ "say.rule_4": "Darrere els pots de botons trobes una clau petita daurada!",
+ "say.rule_5": "La clau hi entra. Clic: el trineu és obert!",
+ "say.hint_6": "El magatzem és fosc. Hi ha llum al taller?",
+ "say.hint_7": "Mira el prestatge del magatzem.",
+ "say.hint_8": "Fes servir la clau al trineu."
+}

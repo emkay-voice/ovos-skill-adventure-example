@@ -1,0 +1,66 @@
+{
+ "title": "The elves' workshop",
+ "names": [
+  "The elves' workshop"
+ ],
+ "about": "",
+ "intro": [
+  "It is the night before Christmas, and Santa's sleigh is locked. The key is somewhere in the workshop – find it, or there will be no presents this year!"
+ ],
+ "win": [
+  "The sleigh's lock clicks open, the bells jingle, and off it flies into the starry night. Merry Christmas!"
+ ],
+ "room.workshop.name": "the workshop",
+ "room.workshop.names": [
+  "the workshop",
+  "workshop"
+ ],
+ "room.workshop.description": "The elves' workshop. Half-finished toys are everywhere, and it smells of gingerbread.",
+ "room.storeroom.name": "the storeroom",
+ "room.storeroom.names": [
+  "the storeroom",
+  "storeroom"
+ ],
+ "room.storeroom.description": "A cold storeroom full of shelves.",
+ "room.sleigh.name": "the sleigh",
+ "room.sleigh.names": [
+  "the sleigh",
+  "sleigh"
+ ],
+ "room.sleigh.description": "Santa's sleigh, packed with presents.",
+ "item.torch.name": "the torch",
+ "item.torch.names": [
+  "the torch",
+  "torch"
+ ],
+ "item.torch.here": "A torch lies on the workbench.",
+ "item.torch.description": "An elf's torch, small but bright.",
+ "item.shelf.name": "the shelf",
+ "item.shelf.names": [
+  "the shelf",
+  "shelf"
+ ],
+ "item.shelf.here": "A tall shelf stands against the wall.",
+ "item.shelf.description": "Jars of nails, ribbons and buttons.",
+ "item.key.name": "the key",
+ "item.key.names": [
+  "the key",
+  "key"
+ ],
+ "item.key.here": "A little golden key.",
+ "item.key.description": "It has a tiny star on it.",
+ "exit.workshop.way1.names": [],
+ "exit.workshop.way1.here": "A door leads to the dark storeroom.",
+ "exit.workshop.way2.names": [],
+ "exit.workshop.way2.here": "Santa's sleigh stands by the big gate.",
+ "exit.storeroom.way1.names": [
+  "back"
+ ],
+ "exit.storeroom.way1.here": "The door leads back to the workshop.",
+ "say.locked_workshop_way2": "The sleigh is locked. You need a key.",
+ "say.rule_4": "Behind the jars of buttons you find a little golden key!",
+ "say.rule_5": "The key fits. Click – the sleigh is unlocked!",
+ "say.hint_6": "The storeroom is dark. Is there a light in the workshop?",
+ "say.hint_7": "Look at the shelf in the storeroom.",
+ "say.hint_8": "Use the key on the sleigh."
+}

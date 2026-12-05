@@ -17,7 +17,7 @@ def _adventure_picture(name, square):
     kind = mimetypes.guess_type(name)[0] or "image/png"
     if kind == "image/svg+xml":
         return base64.b64decode(data).decode("utf-8")
-    w, h = (200, 200) if square else (800, 500)
+    w, h = (100, 100) if square else (800, 500)
     fit = "meet" if square else "slice"
     return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {w} {h}">'
             f'<image width="{w}" height="{h}" preserveAspectRatio="xMidYMid {fit}" '
@@ -33,7 +33,8 @@ class TheElvesWorkshopSkill(OVOSSkill):
         """Hand the adventure to the adventure skill (ovos-skill-adventure), which plays it."""
         folder = Path(__file__).parent
         adventure = json.loads((folder / "adventure.json").read_text(encoding="utf-8"))
-        texts = json.loads((folder / "adventure_texts.json").read_text(encoding="utf-8"))
+        texts = {d.name: json.loads((d / "adventure.json").read_text(encoding="utf-8"))
+                 for d in (folder / "locale").iterdir() if (d / "adventure.json").exists()}
         pictures = {}
         for room in adventure["rooms"].values():
             if room.get("picture"):

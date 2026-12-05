@@ -61,6 +61,7 @@
          "TEXT": "The elves' workshop. Half-finished toys are everywhere, and it smells of gingerbread.",
          "PICTURE": "",
          "DARK": false,
+         "DARK_WHILE": "",
          "WIN": false
         },
         "inputs": {
@@ -112,7 +113,8 @@
                 "PICTURE": "",
                 "TAKE": true,
                 "LIGHT": true,
-                "HIDDEN": false
+                "HIDDEN": false,
+                "CARRIED": false
                },
                "inputs": {
                 "NAMES": {
@@ -150,6 +152,7 @@
            "TEXT": "A cold storeroom full of shelves.",
            "PICTURE": "",
            "DARK": true,
+           "DARK_WHILE": "",
            "WIN": false
           },
           "inputs": {
@@ -192,7 +195,8 @@
                 "PICTURE": "",
                 "TAKE": false,
                 "LIGHT": false,
-                "HIDDEN": false
+                "HIDDEN": false,
+                "CARRIED": false
                },
                "inputs": {
                 "NAMES": {
@@ -224,7 +228,8 @@
                   "PICTURE": "",
                   "TAKE": true,
                   "LIGHT": false,
-                  "HIDDEN": true
+                  "HIDDEN": true,
+                  "CARRIED": false
                  },
                  "inputs": {
                   "NAMES": {
@@ -262,6 +267,7 @@
              "TEXT": "Santa's sleigh, packed with presents.",
              "PICTURE": "",
              "DARK": false,
+             "DARK_WHILE": "",
              "WIN": true
             },
             "inputs": {

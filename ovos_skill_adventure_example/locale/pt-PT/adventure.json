@@ -1,0 +1,66 @@
+{
+ "title": "A oficina dos duendes",
+ "names": [
+  "A oficina dos duendes"
+ ],
+ "about": "",
+ "intro": [
+  "É a noite de Natal, e o trenó do Pai Natal está trancado. A chave está algures na oficina – encontra-a, ou não haverá presentes este ano!"
+ ],
+ "win": [
+  "O cadeado do trenó abre-se, os sinos tocam, e lá vai ele pela noite estrelada. Feliz Natal!"
+ ],
+ "room.workshop.name": "oficina",
+ "room.workshop.names": [
+  "oficina",
+  "workshop"
+ ],
+ "room.workshop.description": "A oficina dos duendes. Há brinquedos meio feitos por todo o lado, e cheira a pão de gengibre.",
+ "room.storeroom.name": "arrecadação",
+ "room.storeroom.names": [
+  "arrecadação",
+  "storeroom"
+ ],
+ "room.storeroom.description": "Uma arrecadação fria cheia de prateleiras.",
+ "room.sleigh.name": "trenó",
+ "room.sleigh.names": [
+  "trenó",
+  "sleigh"
+ ],
+ "room.sleigh.description": "O trenó do Pai Natal, cheio de presentes.",
+ "item.torch.name": "lanterna",
+ "item.torch.names": [
+  "lanterna",
+  "torch"
+ ],
+ "item.torch.here": "Uma lanterna está na bancada.",
+ "item.torch.description": "Uma lanterna de duende, pequena mas forte.",
+ "item.shelf.name": "estante",
+ "item.shelf.names": [
+  "estante",
+  "shelf"
+ ],
+ "item.shelf.here": "Uma estante alta está encostada à parede.",
+ "item.shelf.description": "Frascos de pregos, fitas e botões.",
+ "item.key.name": "chave",
+ "item.key.names": [
+  "chave",
+  "key"
+ ],
+ "item.key.here": "Uma chavinha dourada.",
+ "item.key.description": "Tem uma estrelinha.",
+ "exit.workshop.way1.names": [],
+ "exit.workshop.way1.here": "Uma porta leva à arrecadação escura.",
+ "exit.workshop.way2.names": [],
+ "exit.workshop.way2.here": "O trenó está junto ao grande portão.",
+ "exit.storeroom.way1.names": [
+  "voltar"
+ ],
+ "exit.storeroom.way1.here": "A porta leva de volta à oficina.",
+ "say.locked_workshop_way2": "O trenó está trancado. Precisas de uma chave.",
+ "say.rule_4": "Atrás dos frascos de botões encontras uma chavinha dourada!",
+ "say.rule_5": "A chave serve. Clique – o trenó está aberto!",
+ "say.hint_6": "A arrecadação está escura. Há luz na oficina?",
+ "say.hint_7": "Olha para a estante na arrecadação.",
+ "say.hint_8": "Usa a chave no trenó."
+}

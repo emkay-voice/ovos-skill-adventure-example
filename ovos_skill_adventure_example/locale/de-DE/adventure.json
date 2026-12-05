@@ -1,0 +1,66 @@
+{
+ "title": "Die Wichtelwerkstatt",
+ "names": [
+  "Die Wichtelwerkstatt"
+ ],
+ "about": "",
+ "intro": [
+  "Es ist die Nacht vor Weihnachten, und der Schlitten des Weihnachtsmanns ist abgeschlossen. Der Schlüssel ist irgendwo in der Werkstatt – finde ihn, sonst gibt es dieses Jahr keine Geschenke!"
+ ],
+ "win": [
+  "Das Schloss des Schlittens springt auf, die Glöckchen klingeln, und los geht's in die Sternennacht. Frohe Weihnachten!"
+ ],
+ "room.workshop.name": "werkstatt",
+ "room.workshop.names": [
+  "werkstatt",
+  "workshop"
+ ],
+ "room.workshop.description": "Die Werkstatt der Wichtel. Überall halbfertiges Spielzeug, und es duftet nach Lebkuchen.",
+ "room.storeroom.name": "lagerraum",
+ "room.storeroom.names": [
+  "lagerraum",
+  "storeroom"
+ ],
+ "room.storeroom.description": "Ein kalter Lagerraum voller Regale.",
+ "room.sleigh.name": "schlitten",
+ "room.sleigh.names": [
+  "schlitten",
+  "sleigh"
+ ],
+ "room.sleigh.description": "Der Schlitten des Weihnachtsmanns, voller Geschenke.",
+ "item.torch.name": "taschenlampe",
+ "item.torch.names": [
+  "taschenlampe",
+  "torch"
+ ],
+ "item.torch.here": "Eine Taschenlampe liegt auf der Werkbank.",
+ "item.torch.description": "Eine Wichteltaschenlampe, klein, aber hell.",
+ "item.shelf.name": "regal",
+ "item.shelf.names": [
+  "regal",
+  "shelf"
+ ],
+ "item.shelf.here": "Ein hohes Regal steht an der Wand.",
+ "item.shelf.description": "Gläser mit Nägeln, Bändern und Knöpfen.",
+ "item.key.name": "schlüssel",
+ "item.key.names": [
+  "schlüssel",
+  "key"
+ ],
+ "item.key.here": "Ein kleiner goldener Schlüssel.",
+ "item.key.description": "Ein winziger Stern ist darauf.",
+ "exit.workshop.way1.names": [],
+ "exit.workshop.way1.here": "Eine Tür führt in den dunklen Lagerraum.",
+ "exit.workshop.way2.names": [],
+ "exit.workshop.way2.here": "Der Schlitten steht am großen Tor.",
+ "exit.storeroom.way1.names": [
+  "zurück"
+ ],
+ "exit.storeroom.way1.here": "Die Tür führt zurück in die Werkstatt.",
+ "say.locked_workshop_way2": "Der Schlitten ist abgeschlossen. Du brauchst einen Schlüssel.",
+ "say.rule_4": "Hinter den Knopfgläsern findest du einen kleinen goldenen Schlüssel!",
+ "say.rule_5": "Der Schlüssel passt. Klick – der Schlitten ist offen!",
+ "say.hint_6": "Der Lagerraum ist dunkel. Gibt es Licht in der Werkstatt?",
+ "say.hint_7": "Untersuche das Regal im Lagerraum.",
+ "say.hint_8": "Benutze den Schlüssel am Schlitten."
+}

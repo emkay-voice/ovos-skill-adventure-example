@@ -1,0 +1,66 @@
+{
+ "title": "El taller de los elfos",
+ "names": [
+  "El taller de los elfos"
+ ],
+ "about": "",
+ "intro": [
+  "Es Nochebuena y el trineo de Papá Noel está cerrado con llave. La llave está en algún lugar del taller: ¡encuéntrala o este año no habrá regalos!"
+ ],
+ "win": [
+  "El candado del trineo se abre, los cascabeles suenan y sale volando hacia la noche estrellada. ¡Feliz Navidad!"
+ ],
+ "room.workshop.name": "taller",
+ "room.workshop.names": [
+  "taller",
+  "workshop"
+ ],
+ "room.workshop.description": "El taller de los elfos. Hay juguetes a medio hacer por todas partes y huele a pan de jengibre.",
+ "room.storeroom.name": "almacén",
+ "room.storeroom.names": [
+  "almacén",
+  "storeroom"
+ ],
+ "room.storeroom.description": "Un almacén frío lleno de estanterías.",
+ "room.sleigh.name": "trineo",
+ "room.sleigh.names": [
+  "trineo",
+  "sleigh"
+ ],
+ "room.sleigh.description": "El trineo de Papá Noel, cargado de regalos.",
+ "item.torch.name": "linterna",
+ "item.torch.names": [
+  "linterna",
+  "torch"
+ ],
+ "item.torch.here": "Hay una linterna sobre el banco de trabajo.",
+ "item.torch.description": "Una linterna de elfo, pequeña pero brillante.",
+ "item.shelf.name": "estantería",
+ "item.shelf.names": [
+  "estantería",
+  "shelf"
+ ],
+ "item.shelf.here": "Una estantería alta está contra la pared.",
+ "item.shelf.description": "Tarros de clavos, cintas y botones.",
+ "item.key.name": "llave",
+ "item.key.names": [
+  "llave",
+  "key"
+ ],
+ "item.key.here": "Una llavecita dorada.",
+ "item.key.description": "Tiene una estrella diminuta.",
+ "exit.workshop.way1.names": [],
+ "exit.workshop.way1.here": "Una puerta lleva al almacén oscuro.",
+ "exit.workshop.way2.names": [],
+ "exit.workshop.way2.here": "El trineo espera junto al gran portón.",
+ "exit.storeroom.way1.names": [
+  "atrás"
+ ],
+ "exit.storeroom.way1.here": "La puerta vuelve al taller.",
+ "say.locked_workshop_way2": "El trineo está cerrado. Necesitas una llave.",
+ "say.rule_4": "¡Detrás de los tarros de botones encuentras una llavecita dorada!",
+ "say.rule_5": "La llave encaja. Clic: ¡el trineo está abierto!",
+ "say.hint_6": "El almacén está oscuro. ¿Hay luz en el taller?",
+ "say.hint_7": "Mira la estantería del almacén.",
+ "say.hint_8": "Usa la llave en el trineo."
+}

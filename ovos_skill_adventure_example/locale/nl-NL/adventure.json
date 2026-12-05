@@ -1,0 +1,66 @@
+{
+ "title": "De elfenwerkplaats",
+ "names": [
+  "De elfenwerkplaats"
+ ],
+ "about": "",
+ "intro": [
+  "Het is de nacht voor Kerstmis, en de slee van de Kerstman zit op slot. De sleutel ligt ergens in de werkplaats – vind hem, anders zijn er dit jaar geen cadeaus!"
+ ],
+ "win": [
+  "Het slot van de slee springt open, de belletjes rinkelen en weg vliegt hij de sterrennacht in. Vrolijk kerstfeest!"
+ ],
+ "room.workshop.name": "werkplaats",
+ "room.workshop.names": [
+  "werkplaats",
+  "workshop"
+ ],
+ "room.workshop.description": "De werkplaats van de elfen. Overal half afgemaakt speelgoed, en het ruikt naar peperkoek.",
+ "room.storeroom.name": "opslagruimte",
+ "room.storeroom.names": [
+  "opslagruimte",
+  "storeroom"
+ ],
+ "room.storeroom.description": "Een koude opslagruimte vol planken.",
+ "room.sleigh.name": "slee",
+ "room.sleigh.names": [
+  "slee",
+  "sleigh"
+ ],
+ "room.sleigh.description": "De slee van de Kerstman, vol cadeaus.",
+ "item.torch.name": "zaklamp",
+ "item.torch.names": [
+  "zaklamp",
+  "torch"
+ ],
+ "item.torch.here": "Er ligt een zaklamp op de werkbank.",
+ "item.torch.description": "Een elfenzaklamp, klein maar fel.",
+ "item.shelf.name": "kast",
+ "item.shelf.names": [
+  "kast",
+  "shelf"
+ ],
+ "item.shelf.here": "Er staat een hoge kast tegen de muur.",
+ "item.shelf.description": "Potten met spijkers, linten en knopen.",
+ "item.key.name": "sleutel",
+ "item.key.names": [
+  "sleutel",
+  "key"
+ ],
+ "item.key.here": "Een klein gouden sleuteltje.",
+ "item.key.description": "Er staat een piepklein sterretje op.",
+ "exit.workshop.way1.names": [],
+ "exit.workshop.way1.here": "Een deur leidt naar de donkere opslagruimte.",
+ "exit.workshop.way2.names": [],
+ "exit.workshop.way2.here": "De slee staat bij de grote poort.",
+ "exit.storeroom.way1.names": [
+  "terug"
+ ],
+ "exit.storeroom.way1.here": "De deur leidt terug naar de werkplaats.",
+ "say.locked_workshop_way2": "De slee zit op slot. Je hebt een sleutel nodig.",
+ "say.rule_4": "Achter de potten met knopen vind je een klein gouden sleuteltje!",
+ "say.rule_5": "De sleutel past. Klik – de slee is open!",
+ "say.hint_6": "De opslagruimte is donker. Is er licht in de werkplaats?",
+ "say.hint_7": "Bekijk de kast in de opslagruimte.",
+ "say.hint_8": "Gebruik de sleutel op de slee."
+}

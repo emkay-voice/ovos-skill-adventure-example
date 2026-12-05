@@ -1,0 +1,66 @@
+{
+ "title": "Iratxoen tailerra",
+ "names": [
+  "Iratxoen tailerra"
+ ],
+ "about": "",
+ "intro": [
+  "Gabon gaua da, eta Olentzeroren lera giltzaz itxita dago. Giltza tailerreko nonbait dago: aurkitu, edo aurten ez da oparirik izango!"
+ ],
+ "win": [
+  "Leraren giltzarrapoa irekitzen da, kanpaiek jotzen dute, eta hegan doa gau izartsuan barrena. Eguberri on!"
+ ],
+ "room.workshop.name": "tailerra",
+ "room.workshop.names": [
+  "tailerra",
+  "workshop"
+ ],
+ "room.workshop.description": "Iratxoen tailerra. Erdi egindako jostailuak nonahi, eta jengibre-ogi usaina dago.",
+ "room.storeroom.name": "biltegia",
+ "room.storeroom.names": [
+  "biltegia",
+  "storeroom"
+ ],
+ "room.storeroom.description": "Apalez betetako biltegi hotz bat.",
+ "room.sleigh.name": "lera",
+ "room.sleigh.names": [
+  "lera",
+  "sleigh"
+ ],
+ "room.sleigh.description": "Olentzeroren lera, opariz beteta.",
+ "item.torch.name": "linterna",
+ "item.torch.names": [
+  "linterna",
+  "torch"
+ ],
+ "item.torch.here": "Linterna bat dago lan-mahaian.",
+ "item.torch.description": "Iratxo-linterna bat, txikia baina argitsua.",
+ "item.shelf.name": "apala",
+ "item.shelf.names": [
+  "apala",
+  "shelf"
+ ],
+ "item.shelf.here": "Apal altu bat dago hormaren kontra.",
+ "item.shelf.description": "Iltze, zinta eta botoi potoak.",
+ "item.key.name": "giltza",
+ "item.key.names": [
+  "giltza",
+  "key"
+ ],
+ "item.key.here": "Urrezko giltza txiki bat.",
+ "item.key.description": "Izar txiki-txiki bat du.",
+ "exit.workshop.way1.names": [],
+ "exit.workshop.way1.here": "Ate batek biltegi ilunera darama.",
+ "exit.workshop.way2.names": [],
+ "exit.workshop.way2.here": "Lera ate handiaren ondoan dago.",
+ "exit.storeroom.way1.names": [
+  "atzera"
+ ],
+ "exit.storeroom.way1.here": "Ateak tailerrera itzultzen da.",
+ "say.locked_workshop_way2": "Lera giltzaz itxita dago. Giltza bat behar duzu.",
+ "say.rule_4": "Botoi poten atzean urrezko giltza txiki bat aurkitzen duzu!",
+ "say.rule_5": "Giltza sartzen da. Klik – lera irekita dago!",
+ "say.hint_6": "Biltegia iluna dago. Ba al dago argirik tailerrean?",
+ "say.hint_7": "Begiratu biltegiko apala.",
+ "say.hint_8": "Erabili giltza leran."
+}

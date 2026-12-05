@@ -1,0 +1,66 @@
+{
+ "title": "Nisseværkstedet",
+ "names": [
+  "Nisseværkstedet"
+ ],
+ "about": "",
+ "intro": [
+  "Det er natten før jul, og julemandens kane er låst. Nøglen er et sted i værkstedet – find den, ellers bliver der ingen gaver i år!"
+ ],
+ "win": [
+  "Kanens lås klikker op, klokkerne kimer, og væk flyver den ud i stjernenatten. Glædelig jul!"
+ ],
+ "room.workshop.name": "værkstedet",
+ "room.workshop.names": [
+  "værkstedet",
+  "workshop"
+ ],
+ "room.workshop.description": "Nissernes værksted. Der er halvfærdigt legetøj overalt, og det dufter af honningkager.",
+ "room.storeroom.name": "lagerrummet",
+ "room.storeroom.names": [
+  "lagerrummet",
+  "storeroom"
+ ],
+ "room.storeroom.description": "Et koldt lagerrum fuldt af hylder.",
+ "room.sleigh.name": "kanen",
+ "room.sleigh.names": [
+  "kanen",
+  "sleigh"
+ ],
+ "room.sleigh.description": "Julemandens kane, fyldt med gaver.",
+ "item.torch.name": "lommelygten",
+ "item.torch.names": [
+  "lommelygten",
+  "torch"
+ ],
+ "item.torch.here": "En lommelygte ligger på arbejdsbordet.",
+ "item.torch.description": "En nisselommelygte, lille men klar.",
+ "item.shelf.name": "reolen",
+ "item.shelf.names": [
+  "reolen",
+  "shelf"
+ ],
+ "item.shelf.here": "En høj reol står op ad væggen.",
+ "item.shelf.description": "Glas med søm, bånd og knapper.",
+ "item.key.name": "nøglen",
+ "item.key.names": [
+  "nøglen",
+  "key"
+ ],
+ "item.key.here": "En lille gylden nøgle.",
+ "item.key.description": "Der er en lillebitte stjerne på den.",
+ "exit.workshop.way1.names": [],
+ "exit.workshop.way1.here": "En dør fører ind til det mørke lagerrum.",
+ "exit.workshop.way2.names": [],
+ "exit.workshop.way2.here": "Julemandens kane står ved den store port.",
+ "exit.storeroom.way1.names": [
+  "tilbage"
+ ],
+ "exit.storeroom.way1.here": "Døren fører tilbage til værkstedet.",
+ "say.locked_workshop_way2": "Kanen er låst. Du skal bruge en nøgle.",
+ "say.rule_4": "Bag glassene med knapper finder du en lille gylden nøgle!",
+ "say.rule_5": "Nøglen passer. Klik – kanen er låst op!",
+ "say.hint_6": "Lagerrummet er mørkt. Er der lys i værkstedet?",
+ "say.hint_7": "Kig på reolen i lagerrummet.",
+ "say.hint_8": "Brug nøglen på kanen."
+}
