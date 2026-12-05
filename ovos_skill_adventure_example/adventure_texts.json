@@ -1,0 +1,1118 @@
+{
+ "en-US": {
+  "title": "The elves' workshop",
+  "names": [
+   "The elves' workshop"
+  ],
+  "about": "",
+  "intro": [
+   "It is the night before Christmas, and Santa's sleigh is locked. The key is somewhere in the workshop – find it, or there will be no presents this year!"
+  ],
+  "win": [
+   "The sleigh's lock clicks open, the bells jingle, and off it flies into the starry night. Merry Christmas!"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "the workshop",
+    "names": [
+     "the workshop",
+     "workshop"
+    ],
+    "description": "The elves' workshop. Half-finished toys are everywhere, and it smells of gingerbread."
+   },
+   "storeroom": {
+    "name": "the storeroom",
+    "names": [
+     "the storeroom",
+     "storeroom"
+    ],
+    "description": "A cold storeroom full of shelves."
+   },
+   "sleigh": {
+    "name": "the sleigh",
+    "names": [
+     "the sleigh",
+     "sleigh"
+    ],
+    "description": "Santa's sleigh, packed with presents."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "the torch",
+    "names": [
+     "the torch",
+     "torch"
+    ],
+    "here": "A torch lies on the workbench.",
+    "description": "An elf's torch, small but bright."
+   },
+   "shelf": {
+    "name": "the shelf",
+    "names": [
+     "the shelf",
+     "shelf"
+    ],
+    "here": "A tall shelf stands against the wall.",
+    "description": "Jars of nails, ribbons and buttons."
+   },
+   "key": {
+    "name": "the key",
+    "names": [
+     "the key",
+     "key"
+    ],
+    "here": "A little golden key.",
+    "description": "It has a tiny star on it."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "A door leads to the dark storeroom."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "Santa's sleigh stands by the big gate."
+   },
+   "storeroom.way1": {
+    "names": [
+     "back"
+    ],
+    "here": "The door leads back to the workshop."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "The sleigh is locked. You need a key.",
+   "rule_4": "Behind the jars of buttons you find a little golden key!",
+   "rule_5": "The key fits. Click – the sleigh is unlocked!",
+   "hint_6": "The storeroom is dark. Is there a light in the workshop?",
+   "hint_7": "Look at the shelf in the storeroom.",
+   "hint_8": "Use the key on the sleigh."
+  }
+ },
+ "da-DK": {
+  "title": "Nisseværkstedet",
+  "names": [
+   "Nisseværkstedet"
+  ],
+  "about": "",
+  "intro": [
+   "Det er natten før jul, og julemandens kane er låst. Nøglen er et sted i værkstedet – find den, ellers bliver der ingen gaver i år!"
+  ],
+  "win": [
+   "Kanens lås klikker op, klokkerne kimer, og væk flyver den ud i stjernenatten. Glædelig jul!"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "værkstedet",
+    "names": [
+     "værkstedet",
+     "workshop"
+    ],
+    "description": "Nissernes værksted. Der er halvfærdigt legetøj overalt, og det dufter af honningkager."
+   },
+   "storeroom": {
+    "name": "lagerrummet",
+    "names": [
+     "lagerrummet",
+     "storeroom"
+    ],
+    "description": "Et koldt lagerrum fuldt af hylder."
+   },
+   "sleigh": {
+    "name": "kanen",
+    "names": [
+     "kanen",
+     "sleigh"
+    ],
+    "description": "Julemandens kane, fyldt med gaver."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "lommelygten",
+    "names": [
+     "lommelygten",
+     "torch"
+    ],
+    "here": "En lommelygte ligger på arbejdsbordet.",
+    "description": "En nisselommelygte, lille men klar."
+   },
+   "shelf": {
+    "name": "reolen",
+    "names": [
+     "reolen",
+     "shelf"
+    ],
+    "here": "En høj reol står op ad væggen.",
+    "description": "Glas med søm, bånd og knapper."
+   },
+   "key": {
+    "name": "nøglen",
+    "names": [
+     "nøglen",
+     "key"
+    ],
+    "here": "En lille gylden nøgle.",
+    "description": "Der er en lillebitte stjerne på den."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "En dør fører ind til det mørke lagerrum."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "Julemandens kane står ved den store port."
+   },
+   "storeroom.way1": {
+    "names": [
+     "tilbage"
+    ],
+    "here": "Døren fører tilbage til værkstedet."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "Kanen er låst. Du skal bruge en nøgle.",
+   "rule_4": "Bag glassene med knapper finder du en lille gylden nøgle!",
+   "rule_5": "Nøglen passer. Klik – kanen er låst op!",
+   "hint_6": "Lagerrummet er mørkt. Er der lys i værkstedet?",
+   "hint_7": "Kig på reolen i lagerrummet.",
+   "hint_8": "Brug nøglen på kanen."
+  }
+ },
+ "de-DE": {
+  "title": "Die Wichtelwerkstatt",
+  "names": [
+   "Die Wichtelwerkstatt"
+  ],
+  "about": "",
+  "intro": [
+   "Es ist die Nacht vor Weihnachten, und der Schlitten des Weihnachtsmanns ist abgeschlossen. Der Schlüssel ist irgendwo in der Werkstatt – finde ihn, sonst gibt es dieses Jahr keine Geschenke!"
+  ],
+  "win": [
+   "Das Schloss des Schlittens springt auf, die Glöckchen klingeln, und los geht's in die Sternennacht. Frohe Weihnachten!"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "werkstatt",
+    "names": [
+     "werkstatt",
+     "workshop"
+    ],
+    "description": "Die Werkstatt der Wichtel. Überall halbfertiges Spielzeug, und es duftet nach Lebkuchen."
+   },
+   "storeroom": {
+    "name": "lagerraum",
+    "names": [
+     "lagerraum",
+     "storeroom"
+    ],
+    "description": "Ein kalter Lagerraum voller Regale."
+   },
+   "sleigh": {
+    "name": "schlitten",
+    "names": [
+     "schlitten",
+     "sleigh"
+    ],
+    "description": "Der Schlitten des Weihnachtsmanns, voller Geschenke."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "taschenlampe",
+    "names": [
+     "taschenlampe",
+     "torch"
+    ],
+    "here": "Eine Taschenlampe liegt auf der Werkbank.",
+    "description": "Eine Wichteltaschenlampe, klein, aber hell."
+   },
+   "shelf": {
+    "name": "regal",
+    "names": [
+     "regal",
+     "shelf"
+    ],
+    "here": "Ein hohes Regal steht an der Wand.",
+    "description": "Gläser mit Nägeln, Bändern und Knöpfen."
+   },
+   "key": {
+    "name": "schlüssel",
+    "names": [
+     "schlüssel",
+     "key"
+    ],
+    "here": "Ein kleiner goldener Schlüssel.",
+    "description": "Ein winziger Stern ist darauf."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "Eine Tür führt in den dunklen Lagerraum."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "Der Schlitten steht am großen Tor."
+   },
+   "storeroom.way1": {
+    "names": [
+     "zurück"
+    ],
+    "here": "Die Tür führt zurück in die Werkstatt."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "Der Schlitten ist abgeschlossen. Du brauchst einen Schlüssel.",
+   "rule_4": "Hinter den Knopfgläsern findest du einen kleinen goldenen Schlüssel!",
+   "rule_5": "Der Schlüssel passt. Klick – der Schlitten ist offen!",
+   "hint_6": "Der Lagerraum ist dunkel. Gibt es Licht in der Werkstatt?",
+   "hint_7": "Untersuche das Regal im Lagerraum.",
+   "hint_8": "Benutze den Schlüssel am Schlitten."
+  }
+ },
+ "nl-NL": {
+  "title": "De elfenwerkplaats",
+  "names": [
+   "De elfenwerkplaats"
+  ],
+  "about": "",
+  "intro": [
+   "Het is de nacht voor Kerstmis, en de slee van de Kerstman zit op slot. De sleutel ligt ergens in de werkplaats – vind hem, anders zijn er dit jaar geen cadeaus!"
+  ],
+  "win": [
+   "Het slot van de slee springt open, de belletjes rinkelen en weg vliegt hij de sterrennacht in. Vrolijk kerstfeest!"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "werkplaats",
+    "names": [
+     "werkplaats",
+     "workshop"
+    ],
+    "description": "De werkplaats van de elfen. Overal half afgemaakt speelgoed, en het ruikt naar peperkoek."
+   },
+   "storeroom": {
+    "name": "opslagruimte",
+    "names": [
+     "opslagruimte",
+     "storeroom"
+    ],
+    "description": "Een koude opslagruimte vol planken."
+   },
+   "sleigh": {
+    "name": "slee",
+    "names": [
+     "slee",
+     "sleigh"
+    ],
+    "description": "De slee van de Kerstman, vol cadeaus."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "zaklamp",
+    "names": [
+     "zaklamp",
+     "torch"
+    ],
+    "here": "Er ligt een zaklamp op de werkbank.",
+    "description": "Een elfenzaklamp, klein maar fel."
+   },
+   "shelf": {
+    "name": "kast",
+    "names": [
+     "kast",
+     "shelf"
+    ],
+    "here": "Er staat een hoge kast tegen de muur.",
+    "description": "Potten met spijkers, linten en knopen."
+   },
+   "key": {
+    "name": "sleutel",
+    "names": [
+     "sleutel",
+     "key"
+    ],
+    "here": "Een klein gouden sleuteltje.",
+    "description": "Er staat een piepklein sterretje op."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "Een deur leidt naar de donkere opslagruimte."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "De slee staat bij de grote poort."
+   },
+   "storeroom.way1": {
+    "names": [
+     "terug"
+    ],
+    "here": "De deur leidt terug naar de werkplaats."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "De slee zit op slot. Je hebt een sleutel nodig.",
+   "rule_4": "Achter de potten met knopen vind je een klein gouden sleuteltje!",
+   "rule_5": "De sleutel past. Klik – de slee is open!",
+   "hint_6": "De opslagruimte is donker. Is er licht in de werkplaats?",
+   "hint_7": "Bekijk de kast in de opslagruimte.",
+   "hint_8": "Gebruik de sleutel op de slee."
+  }
+ },
+ "fr-FR": {
+  "title": "L'atelier des lutins",
+  "names": [
+   "L'atelier des lutins"
+  ],
+  "about": "",
+  "intro": [
+   "C'est la nuit de Noël, et le traîneau du père Noël est fermé à clé. La clé est quelque part dans l'atelier – trouve-la, sinon pas de cadeaux cette année !"
+  ],
+  "win": [
+   "Le cadenas du traîneau s'ouvre, les grelots tintent, et le voilà parti dans la nuit étoilée. Joyeux Noël !"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "atelier",
+    "names": [
+     "atelier",
+     "workshop"
+    ],
+    "description": "L'atelier des lutins. Des jouets à moitié finis partout, et ça sent le pain d'épices."
+   },
+   "storeroom": {
+    "name": "réserve",
+    "names": [
+     "réserve",
+     "storeroom"
+    ],
+    "description": "Une réserve froide pleine d'étagères."
+   },
+   "sleigh": {
+    "name": "traîneau",
+    "names": [
+     "traîneau",
+     "sleigh"
+    ],
+    "description": "Le traîneau du père Noël, chargé de cadeaux."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "lampe",
+    "names": [
+     "lampe",
+     "torch"
+    ],
+    "here": "Une lampe est posée sur l'établi.",
+    "description": "Une lampe de lutin, petite mais brillante."
+   },
+   "shelf": {
+    "name": "étagère",
+    "names": [
+     "étagère",
+     "shelf"
+    ],
+    "here": "Une grande étagère est contre le mur.",
+    "description": "Des bocaux de clous, de rubans et de boutons."
+   },
+   "key": {
+    "name": "clé",
+    "names": [
+     "clé",
+     "key"
+    ],
+    "here": "Une petite clé dorée.",
+    "description": "Il y a une minuscule étoile dessus."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "Une porte mène à la réserve sombre."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "Le traîneau attend près du grand portail."
+   },
+   "storeroom.way1": {
+    "names": [
+     "retour"
+    ],
+    "here": "La porte ramène à l'atelier."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "Le traîneau est fermé à clé. Il te faut une clé.",
+   "rule_4": "Derrière les bocaux de boutons, tu trouves une petite clé dorée !",
+   "rule_5": "La clé va. Clic – le traîneau est ouvert !",
+   "hint_6": "La réserve est sombre. Y a-t-il de la lumière dans l'atelier ?",
+   "hint_7": "Regarde l'étagère dans la réserve.",
+   "hint_8": "Utilise la clé sur le traîneau."
+  }
+ },
+ "es-ES": {
+  "title": "El taller de los elfos",
+  "names": [
+   "El taller de los elfos"
+  ],
+  "about": "",
+  "intro": [
+   "Es Nochebuena y el trineo de Papá Noel está cerrado con llave. La llave está en algún lugar del taller: ¡encuéntrala o este año no habrá regalos!"
+  ],
+  "win": [
+   "El candado del trineo se abre, los cascabeles suenan y sale volando hacia la noche estrellada. ¡Feliz Navidad!"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "taller",
+    "names": [
+     "taller",
+     "workshop"
+    ],
+    "description": "El taller de los elfos. Hay juguetes a medio hacer por todas partes y huele a pan de jengibre."
+   },
+   "storeroom": {
+    "name": "almacén",
+    "names": [
+     "almacén",
+     "storeroom"
+    ],
+    "description": "Un almacén frío lleno de estanterías."
+   },
+   "sleigh": {
+    "name": "trineo",
+    "names": [
+     "trineo",
+     "sleigh"
+    ],
+    "description": "El trineo de Papá Noel, cargado de regalos."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "linterna",
+    "names": [
+     "linterna",
+     "torch"
+    ],
+    "here": "Hay una linterna sobre el banco de trabajo.",
+    "description": "Una linterna de elfo, pequeña pero brillante."
+   },
+   "shelf": {
+    "name": "estantería",
+    "names": [
+     "estantería",
+     "shelf"
+    ],
+    "here": "Una estantería alta está contra la pared.",
+    "description": "Tarros de clavos, cintas y botones."
+   },
+   "key": {
+    "name": "llave",
+    "names": [
+     "llave",
+     "key"
+    ],
+    "here": "Una llavecita dorada.",
+    "description": "Tiene una estrella diminuta."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "Una puerta lleva al almacén oscuro."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "El trineo espera junto al gran portón."
+   },
+   "storeroom.way1": {
+    "names": [
+     "atrás"
+    ],
+    "here": "La puerta vuelve al taller."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "El trineo está cerrado. Necesitas una llave.",
+   "rule_4": "¡Detrás de los tarros de botones encuentras una llavecita dorada!",
+   "rule_5": "La llave encaja. Clic: ¡el trineo está abierto!",
+   "hint_6": "El almacén está oscuro. ¿Hay luz en el taller?",
+   "hint_7": "Mira la estantería del almacén.",
+   "hint_8": "Usa la llave en el trineo."
+  }
+ },
+ "it-IT": {
+  "title": "Il laboratorio degli elfi",
+  "names": [
+   "Il laboratorio degli elfi"
+  ],
+  "about": "",
+  "intro": [
+   "È la notte di Natale e la slitta di Babbo Natale è chiusa a chiave. La chiave è da qualche parte nel laboratorio: trovala, o quest'anno niente regali!"
+  ],
+  "win": [
+   "Il lucchetto della slitta scatta, i campanelli tintinnano e via, nella notte stellata. Buon Natale!"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "laboratorio",
+    "names": [
+     "laboratorio",
+     "workshop"
+    ],
+    "description": "Il laboratorio degli elfi. Giocattoli a metà ovunque, e profumo di pan di zenzero."
+   },
+   "storeroom": {
+    "name": "magazzino",
+    "names": [
+     "magazzino",
+     "storeroom"
+    ],
+    "description": "Un magazzino freddo pieno di scaffali."
+   },
+   "sleigh": {
+    "name": "slitta",
+    "names": [
+     "slitta",
+     "sleigh"
+    ],
+    "description": "La slitta di Babbo Natale, piena di regali."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "torcia",
+    "names": [
+     "torcia",
+     "torch"
+    ],
+    "here": "Una torcia è sul banco da lavoro.",
+    "description": "Una torcia da elfo, piccola ma luminosa."
+   },
+   "shelf": {
+    "name": "scaffale",
+    "names": [
+     "scaffale",
+     "shelf"
+    ],
+    "here": "Uno scaffale alto è contro il muro.",
+    "description": "Barattoli di chiodi, nastri e bottoni."
+   },
+   "key": {
+    "name": "chiave",
+    "names": [
+     "chiave",
+     "key"
+    ],
+    "here": "Una piccola chiave d'oro.",
+    "description": "C'è una stellina sopra."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "Una porta porta nel magazzino buio."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "La slitta aspetta vicino al grande portone."
+   },
+   "storeroom.way1": {
+    "names": [
+     "indietro"
+    ],
+    "here": "La porta riporta al laboratorio."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "La slitta è chiusa a chiave. Ti serve una chiave.",
+   "rule_4": "Dietro i barattoli di bottoni trovi una piccola chiave d'oro!",
+   "rule_5": "La chiave entra. Clic: la slitta è aperta!",
+   "hint_6": "Il magazzino è buio. C'è luce nel laboratorio?",
+   "hint_7": "Guarda lo scaffale nel magazzino.",
+   "hint_8": "Usa la chiave sulla slitta."
+  }
+ },
+ "pt-BR": {
+  "title": "A oficina dos duendes",
+  "names": [
+   "A oficina dos duendes"
+  ],
+  "about": "",
+  "intro": [
+   "É a noite de Natal, e o trenó do Papai Noel está trancado. A chave está em algum lugar da oficina – encontre-a, ou não haverá presentes este ano!"
+  ],
+  "win": [
+   "O cadeado do trenó se abre, os sinos tocam, e lá vai ele pela noite estrelada. Feliz Natal!"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "oficina",
+    "names": [
+     "oficina",
+     "workshop"
+    ],
+    "description": "A oficina dos duendes. Há brinquedos pela metade por toda parte, e cheira a biscoito de gengibre."
+   },
+   "storeroom": {
+    "name": "depósito",
+    "names": [
+     "depósito",
+     "storeroom"
+    ],
+    "description": "Um depósito frio cheio de prateleiras."
+   },
+   "sleigh": {
+    "name": "trenó",
+    "names": [
+     "trenó",
+     "sleigh"
+    ],
+    "description": "O trenó do Papai Noel, cheio de presentes."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "lanterna",
+    "names": [
+     "lanterna",
+     "torch"
+    ],
+    "here": "Uma lanterna está na bancada.",
+    "description": "Uma lanterna de duende, pequena mas forte."
+   },
+   "shelf": {
+    "name": "estante",
+    "names": [
+     "estante",
+     "shelf"
+    ],
+    "here": "Uma estante alta está encostada na parede.",
+    "description": "Potes de pregos, fitas e botões."
+   },
+   "key": {
+    "name": "chave",
+    "names": [
+     "chave",
+     "key"
+    ],
+    "here": "Uma chavinha dourada.",
+    "description": "Tem uma estrelinha nela."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "Uma porta leva ao depósito escuro."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "O trenó está junto ao grande portão."
+   },
+   "storeroom.way1": {
+    "names": [
+     "voltar"
+    ],
+    "here": "A porta leva de volta à oficina."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "O trenó está trancado. Você precisa de uma chave.",
+   "rule_4": "Atrás dos potes de botões você encontra uma chavinha dourada!",
+   "rule_5": "A chave serve. Clique – o trenó está aberto!",
+   "hint_6": "O depósito está escuro. Tem luz na oficina?",
+   "hint_7": "Olhe a estante no depósito.",
+   "hint_8": "Use a chave no trenó."
+  }
+ },
+ "pt-PT": {
+  "title": "A oficina dos duendes",
+  "names": [
+   "A oficina dos duendes"
+  ],
+  "about": "",
+  "intro": [
+   "É a noite de Natal, e o trenó do Pai Natal está trancado. A chave está algures na oficina – encontra-a, ou não haverá presentes este ano!"
+  ],
+  "win": [
+   "O cadeado do trenó abre-se, os sinos tocam, e lá vai ele pela noite estrelada. Feliz Natal!"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "oficina",
+    "names": [
+     "oficina",
+     "workshop"
+    ],
+    "description": "A oficina dos duendes. Há brinquedos meio feitos por todo o lado, e cheira a pão de gengibre."
+   },
+   "storeroom": {
+    "name": "arrecadação",
+    "names": [
+     "arrecadação",
+     "storeroom"
+    ],
+    "description": "Uma arrecadação fria cheia de prateleiras."
+   },
+   "sleigh": {
+    "name": "trenó",
+    "names": [
+     "trenó",
+     "sleigh"
+    ],
+    "description": "O trenó do Pai Natal, cheio de presentes."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "lanterna",
+    "names": [
+     "lanterna",
+     "torch"
+    ],
+    "here": "Uma lanterna está na bancada.",
+    "description": "Uma lanterna de duende, pequena mas forte."
+   },
+   "shelf": {
+    "name": "estante",
+    "names": [
+     "estante",
+     "shelf"
+    ],
+    "here": "Uma estante alta está encostada à parede.",
+    "description": "Frascos de pregos, fitas e botões."
+   },
+   "key": {
+    "name": "chave",
+    "names": [
+     "chave",
+     "key"
+    ],
+    "here": "Uma chavinha dourada.",
+    "description": "Tem uma estrelinha."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "Uma porta leva à arrecadação escura."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "O trenó está junto ao grande portão."
+   },
+   "storeroom.way1": {
+    "names": [
+     "voltar"
+    ],
+    "here": "A porta leva de volta à oficina."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "O trenó está trancado. Precisas de uma chave.",
+   "rule_4": "Atrás dos frascos de botões encontras uma chavinha dourada!",
+   "rule_5": "A chave serve. Clique – o trenó está aberto!",
+   "hint_6": "A arrecadação está escura. Há luz na oficina?",
+   "hint_7": "Olha para a estante na arrecadação.",
+   "hint_8": "Usa a chave no trenó."
+  }
+ },
+ "ca-ES": {
+  "title": "El taller dels follets",
+  "names": [
+   "El taller dels follets"
+  ],
+  "about": "",
+  "intro": [
+   "És la nit de Nadal i el trineu del Pare Noel està tancat amb clau. La clau és en algun lloc del taller: troba-la, o aquest any no hi haurà regals!"
+  ],
+  "win": [
+   "El cadenat del trineu s'obre, els cascavells sonen i se'n va volant cap a la nit estelada. Bon Nadal!"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "taller",
+    "names": [
+     "taller",
+     "workshop"
+    ],
+    "description": "El taller dels follets. Hi ha joguines a mig fer per tot arreu, i fa olor de pa de pessic."
+   },
+   "storeroom": {
+    "name": "magatzem",
+    "names": [
+     "magatzem",
+     "storeroom"
+    ],
+    "description": "Un magatzem fred ple de prestatges."
+   },
+   "sleigh": {
+    "name": "trineu",
+    "names": [
+     "trineu",
+     "sleigh"
+    ],
+    "description": "El trineu del Pare Noel, ple de regals."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "llanterna",
+    "names": [
+     "llanterna",
+     "torch"
+    ],
+    "here": "Hi ha una llanterna sobre el banc de treball.",
+    "description": "Una llanterna de follet, petita però brillant."
+   },
+   "shelf": {
+    "name": "prestatge",
+    "names": [
+     "prestatge",
+     "shelf"
+    ],
+    "here": "Un prestatge alt està contra la paret.",
+    "description": "Pots de claus, cintes i botons."
+   },
+   "key": {
+    "name": "clau",
+    "names": [
+     "clau",
+     "key"
+    ],
+    "here": "Una clau petita daurada.",
+    "description": "Hi ha una estrelleta."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "Una porta porta al magatzem fosc."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "El trineu espera al costat del gran portal."
+   },
+   "storeroom.way1": {
+    "names": [
+     "enrere"
+    ],
+    "here": "La porta torna al taller."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "El trineu està tancat. Necessites una clau.",
+   "rule_4": "Darrere els pots de botons trobes una clau petita daurada!",
+   "rule_5": "La clau hi entra. Clic: el trineu és obert!",
+   "hint_6": "El magatzem és fosc. Hi ha llum al taller?",
+   "hint_7": "Mira el prestatge del magatzem.",
+   "hint_8": "Fes servir la clau al trineu."
+  }
+ },
+ "gl-ES": {
+  "title": "O obradoiro dos elfos",
+  "names": [
+   "O obradoiro dos elfos"
+  ],
+  "about": "",
+  "intro": [
+   "É a noite de Nadal e o trineo do Papá Noel está pechado con chave. A chave está nalgún lugar do obradoiro: atópaa, ou este ano non haberá agasallos!"
+  ],
+  "win": [
+   "O cadeado do trineo ábrese, os cascabeis soan e marcha voando cara á noite estrelada. Bo Nadal!"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "obradoiro",
+    "names": [
+     "obradoiro",
+     "workshop"
+    ],
+    "description": "O obradoiro dos elfos. Hai xoguetes a medio facer por todas partes e cheira a pan de xenxibre."
+   },
+   "storeroom": {
+    "name": "almacén",
+    "names": [
+     "almacén",
+     "storeroom"
+    ],
+    "description": "Un almacén frío cheo de andeis."
+   },
+   "sleigh": {
+    "name": "trineo",
+    "names": [
+     "trineo",
+     "sleigh"
+    ],
+    "description": "O trineo do Papá Noel, cargado de agasallos."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "lanterna",
+    "names": [
+     "lanterna",
+     "torch"
+    ],
+    "here": "Hai unha lanterna no banco de traballo.",
+    "description": "Unha lanterna de elfo, pequena pero brillante."
+   },
+   "shelf": {
+    "name": "andel",
+    "names": [
+     "andel",
+     "shelf"
+    ],
+    "here": "Un andel alto está contra a parede.",
+    "description": "Botes de cravos, cintas e botóns."
+   },
+   "key": {
+    "name": "chave",
+    "names": [
+     "chave",
+     "key"
+    ],
+    "here": "Unha chave pequena dourada.",
+    "description": "Ten unha estreliña."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "Unha porta leva ao almacén escuro."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "O trineo agarda xunto ao gran portalón."
+   },
+   "storeroom.way1": {
+    "names": [
+     "atrás"
+    ],
+    "here": "A porta volve ao obradoiro."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "O trineo está pechado. Precisas unha chave.",
+   "rule_4": "Detrás dos botes de botóns atopas unha chave pequena dourada!",
+   "rule_5": "A chave encaixa. Clic: o trineo está aberto!",
+   "hint_6": "O almacén está escuro. Hai luz no obradoiro?",
+   "hint_7": "Mira o andel do almacén.",
+   "hint_8": "Usa a chave no trineo."
+  }
+ },
+ "eu-ES": {
+  "title": "Iratxoen tailerra",
+  "names": [
+   "Iratxoen tailerra"
+  ],
+  "about": "",
+  "intro": [
+   "Gabon gaua da, eta Olentzeroren lera giltzaz itxita dago. Giltza tailerreko nonbait dago: aurkitu, edo aurten ez da oparirik izango!"
+  ],
+  "win": [
+   "Leraren giltzarrapoa irekitzen da, kanpaiek jotzen dute, eta hegan doa gau izartsuan barrena. Eguberri on!"
+  ],
+  "rooms": {
+   "workshop": {
+    "name": "tailerra",
+    "names": [
+     "tailerra",
+     "workshop"
+    ],
+    "description": "Iratxoen tailerra. Erdi egindako jostailuak nonahi, eta jengibre-ogi usaina dago."
+   },
+   "storeroom": {
+    "name": "biltegia",
+    "names": [
+     "biltegia",
+     "storeroom"
+    ],
+    "description": "Apalez betetako biltegi hotz bat."
+   },
+   "sleigh": {
+    "name": "lera",
+    "names": [
+     "lera",
+     "sleigh"
+    ],
+    "description": "Olentzeroren lera, opariz beteta."
+   }
+  },
+  "items": {
+   "torch": {
+    "name": "linterna",
+    "names": [
+     "linterna",
+     "torch"
+    ],
+    "here": "Linterna bat dago lan-mahaian.",
+    "description": "Iratxo-linterna bat, txikia baina argitsua."
+   },
+   "shelf": {
+    "name": "apala",
+    "names": [
+     "apala",
+     "shelf"
+    ],
+    "here": "Apal altu bat dago hormaren kontra.",
+    "description": "Iltze, zinta eta botoi potoak."
+   },
+   "key": {
+    "name": "giltza",
+    "names": [
+     "giltza",
+     "key"
+    ],
+    "here": "Urrezko giltza txiki bat.",
+    "description": "Izar txiki-txiki bat du."
+   }
+  },
+  "exits": {
+   "workshop.way1": {
+    "names": [],
+    "here": "Ate batek biltegi ilunera darama."
+   },
+   "workshop.way2": {
+    "names": [],
+    "here": "Lera ate handiaren ondoan dago."
+   },
+   "storeroom.way1": {
+    "names": [
+     "atzera"
+    ],
+    "here": "Ateak tailerrera itzultzen da."
+   }
+  },
+  "flags": {},
+  "say": {
+   "locked_workshop_way2": "Lera giltzaz itxita dago. Giltza bat behar duzu.",
+   "rule_4": "Botoi poten atzean urrezko giltza txiki bat aurkitzen duzu!",
+   "rule_5": "Giltza sartzen da. Klik – lera irekita dago!",
+   "hint_6": "Biltegia iluna dago. Ba al dago argirik tailerrean?",
+   "hint_7": "Begiratu biltegiko apala.",
+   "hint_8": "Erabili giltza leran."
+  }
+ }
+}

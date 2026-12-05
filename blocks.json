@@ -1,0 +1,376 @@
+{
+ "emkayBlocks": 1,
+ "title": "The elves' workshop",
+ "author": "emkay-voice",
+ "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints – played by the adventure skill.",
+ "langs": [
+  "en-US",
+  "da-DK",
+  "de-DE",
+  "nl-NL",
+  "fr-FR",
+  "es-ES",
+  "it-IT",
+  "pt-BR",
+  "pt-PT",
+  "ca-ES",
+  "gl-ES",
+  "eu-ES"
+ ],
+ "myBlocks": [],
+ "skillId": "ovos-skill-adventure-example.emkay-voice",
+ "workspace": {
+  "blocks": {
+   "languageVersion": 0,
+   "blocks": [
+    {
+     "type": "emkay_adventure",
+     "x": 30,
+     "y": 30,
+     "data": "{\"en-US\": \"The elves' workshop\", \"da-DK\": \"Nisseværkstedet\", \"de-DE\": \"Die Wichtelwerkstatt\", \"nl-NL\": \"De elfenwerkplaats\", \"fr-FR\": \"L'atelier des lutins\", \"es-ES\": \"El taller de los elfos\", \"it-IT\": \"Il laboratorio degli elfi\", \"pt-BR\": \"A oficina dos duendes\", \"pt-PT\": \"A oficina dos duendes\", \"ca-ES\": \"El taller dels follets\", \"gl-ES\": \"O obradoiro dos elfos\", \"eu-ES\": \"Iratxoen tailerra\"}",
+     "fields": {
+      "TEXT": "The elves' workshop",
+      "MUSIC": "waltz",
+      "WIN_MUSIC": "polka"
+     },
+     "inputs": {
+      "INTRO": {
+       "block": {
+        "type": "emkay_adventure_line",
+        "data": "{\"en-US\": \"It is the night before Christmas, and Santa's sleigh is locked. The key is somewhere in the workshop – find it, or there will be no presents this year!\", \"da-DK\": \"Det er natten før jul, og julemandens kane er låst. Nøglen er et sted i værkstedet – find den, ellers bliver der ingen gaver i år!\", \"de-DE\": \"Es ist die Nacht vor Weihnachten, und der Schlitten des Weihnachtsmanns ist abgeschlossen. Der Schlüssel ist irgendwo in der Werkstatt – finde ihn, sonst gibt es dieses Jahr keine Geschenke!\", \"nl-NL\": \"Het is de nacht voor Kerstmis, en de slee van de Kerstman zit op slot. De sleutel ligt ergens in de werkplaats – vind hem, anders zijn er dit jaar geen cadeaus!\", \"fr-FR\": \"C'est la nuit de Noël, et le traîneau du père Noël est fermé à clé. La clé est quelque part dans l'atelier – trouve-la, sinon pas de cadeaux cette année !\", \"es-ES\": \"Es Nochebuena y el trineo de Papá Noel está cerrado con llave. La llave está en algún lugar del taller: ¡encuéntrala o este año no habrá regalos!\", \"it-IT\": \"È la notte di Natale e la slitta di Babbo Natale è chiusa a chiave. La chiave è da qualche parte nel laboratorio: trovala, o quest'anno niente regali!\", \"pt-BR\": \"É a noite de Natal, e o trenó do Papai Noel está trancado. A chave está em algum lugar da oficina – encontre-a, ou não haverá presentes este ano!\", \"pt-PT\": \"É a noite de Natal, e o trenó do Pai Natal está trancado. A chave está algures na oficina – encontra-a, ou não haverá presentes este ano!\", \"ca-ES\": \"És la nit de Nadal i el trineu del Pare Noel està tancat amb clau. La clau és en algun lloc del taller: troba-la, o aquest any no hi haurà regals!\", \"gl-ES\": \"É a noite de Nadal e o trineo do Papá Noel está pechado con chave. A chave está nalgún lugar do obradoiro: atópaa, ou este ano non haberá agasallos!\", \"eu-ES\": \"Gabon gaua da, eta Olentzeroren lera giltzaz itxita dago. Giltza tailerreko nonbait dago: aurkitu, edo aurten ez da oparirik izango!\"}",
+        "fields": {
+         "TEXT": "It is the night before Christmas, and Santa's sleigh is locked. The key is somewhere in the workshop – find it, or there will be no presents this year!"
+        }
+       }
+      },
+      "WIN": {
+       "block": {
+        "type": "emkay_adventure_line",
+        "data": "{\"en-US\": \"The sleigh's lock clicks open, the bells jingle, and off it flies into the starry night. Merry Christmas!\", \"da-DK\": \"Kanens lås klikker op, klokkerne kimer, og væk flyver den ud i stjernenatten. Glædelig jul!\", \"de-DE\": \"Das Schloss des Schlittens springt auf, die Glöckchen klingeln, und los geht's in die Sternennacht. Frohe Weihnachten!\", \"nl-NL\": \"Het slot van de slee springt open, de belletjes rinkelen en weg vliegt hij de sterrennacht in. Vrolijk kerstfeest!\", \"fr-FR\": \"Le cadenas du traîneau s'ouvre, les grelots tintent, et le voilà parti dans la nuit étoilée. Joyeux Noël !\", \"es-ES\": \"El candado del trineo se abre, los cascabeles suenan y sale volando hacia la noche estrellada. ¡Feliz Navidad!\", \"it-IT\": \"Il lucchetto della slitta scatta, i campanelli tintinnano e via, nella notte stellata. Buon Natale!\", \"pt-BR\": \"O cadeado do trenó se abre, os sinos tocam, e lá vai ele pela noite estrelada. Feliz Natal!\", \"pt-PT\": \"O cadeado do trenó abre-se, os sinos tocam, e lá vai ele pela noite estrelada. Feliz Natal!\", \"ca-ES\": \"El cadenat del trineu s'obre, els cascavells sonen i se'n va volant cap a la nit estelada. Bon Nadal!\", \"gl-ES\": \"O cadeado do trineo ábrese, os cascabeis soan e marcha voando cara á noite estrelada. Bo Nadal!\", \"eu-ES\": \"Leraren giltzarrapoa irekitzen da, kanpaiek jotzen dute, eta hegan doa gau izartsuan barrena. Eguberri on!\"}",
+        "fields": {
+         "TEXT": "The sleigh's lock clicks open, the bells jingle, and off it flies into the starry night. Merry Christmas!"
+        }
+       }
+      },
+      "PARTS": {
+       "block": {
+        "type": "emkay_adventure_room",
+        "data": "{\"en-US\": \"The elves' workshop. Half-finished toys are everywhere, and it smells of gingerbread.\", \"da-DK\": \"Nissernes værksted. Der er halvfærdigt legetøj overalt, og det dufter af honningkager.\", \"de-DE\": \"Die Werkstatt der Wichtel. Überall halbfertiges Spielzeug, und es duftet nach Lebkuchen.\", \"nl-NL\": \"De werkplaats van de elfen. Overal half afgemaakt speelgoed, en het ruikt naar peperkoek.\", \"fr-FR\": \"L'atelier des lutins. Des jouets à moitié finis partout, et ça sent le pain d'épices.\", \"es-ES\": \"El taller de los elfos. Hay juguetes a medio hacer por todas partes y huele a pan de jengibre.\", \"it-IT\": \"Il laboratorio degli elfi. Giocattoli a metà ovunque, e profumo di pan di zenzero.\", \"pt-BR\": \"A oficina dos duendes. Há brinquedos pela metade por toda parte, e cheira a biscoito de gengibre.\", \"pt-PT\": \"A oficina dos duendes. Há brinquedos meio feitos por todo o lado, e cheira a pão de gengibre.\", \"ca-ES\": \"El taller dels follets. Hi ha joguines a mig fer per tot arreu, i fa olor de pa de pessic.\", \"gl-ES\": \"O obradoiro dos elfos. Hai xoguetes a medio facer por todas partes e cheira a pan de xenxibre.\", \"eu-ES\": \"Iratxoen tailerra. Erdi egindako jostailuak nonahi, eta jengibre-ogi usaina dago.\"}",
+        "fields": {
+         "ID": "workshop",
+         "TEXT": "The elves' workshop. Half-finished toys are everywhere, and it smells of gingerbread.",
+         "PICTURE": "",
+         "DARK": false,
+         "WIN": false
+        },
+        "inputs": {
+         "NAMES": {
+          "block": {
+           "type": "emkay_sentence",
+           "data": "{\"en-US\": \"the workshop\", \"da-DK\": \"værkstedet\", \"de-DE\": \"werkstatt\", \"nl-NL\": \"werkplaats\", \"fr-FR\": \"atelier\", \"es-ES\": \"taller\", \"it-IT\": \"laboratorio\", \"pt-BR\": \"oficina\", \"pt-PT\": \"oficina\", \"ca-ES\": \"taller\", \"gl-ES\": \"obradoiro\", \"eu-ES\": \"tailerra\"}",
+           "fields": {
+            "TEXT": "the workshop"
+           }
+          }
+         },
+         "CONTENTS": {
+          "block": {
+           "type": "emkay_adventure_exit",
+           "data": "{\"en-US\": \"A door leads to the dark storeroom.\", \"da-DK\": \"En dør fører ind til det mørke lagerrum.\", \"de-DE\": \"Eine Tür führt in den dunklen Lagerraum.\", \"nl-NL\": \"Een deur leidt naar de donkere opslagruimte.\", \"fr-FR\": \"Une porte mène à la réserve sombre.\", \"es-ES\": \"Una puerta lleva al almacén oscuro.\", \"it-IT\": \"Una porta porta nel magazzino buio.\", \"pt-BR\": \"Uma porta leva ao depósito escuro.\", \"pt-PT\": \"Uma porta leva à arrecadação escura.\", \"ca-ES\": \"Una porta porta al magatzem fosc.\", \"gl-ES\": \"Unha porta leva ao almacén escuro.\", \"eu-ES\": \"Ate batek biltegi ilunera darama.\"}",
+           "fields": {
+            "TO": "storeroom",
+            "TEXT": "A door leads to the dark storeroom.",
+            "LOCKED": ""
+           },
+           "next": {
+            "block": {
+             "type": "emkay_adventure_exit",
+             "data": "{\"en-US\": \"Santa's sleigh stands by the big gate.\", \"da-DK\": \"Julemandens kane står ved den store port.\", \"de-DE\": \"Der Schlitten steht am großen Tor.\", \"nl-NL\": \"De slee staat bij de grote poort.\", \"fr-FR\": \"Le traîneau attend près du grand portail.\", \"es-ES\": \"El trineo espera junto al gran portón.\", \"it-IT\": \"La slitta aspetta vicino al grande portone.\", \"pt-BR\": \"O trenó está junto ao grande portão.\", \"pt-PT\": \"O trenó está junto ao grande portão.\", \"ca-ES\": \"El trineu espera al costat del gran portal.\", \"gl-ES\": \"O trineo agarda xunto ao gran portalón.\", \"eu-ES\": \"Lera ate handiaren ondoan dago.\"}",
+             "fields": {
+              "TO": "sleigh",
+              "TEXT": "Santa's sleigh stands by the big gate.",
+              "LOCKED": "sleigh open"
+             },
+             "inputs": {
+              "LOCKED_SAY": {
+               "block": {
+                "type": "emkay_adventure_line",
+                "data": "{\"en-US\": \"The sleigh is locked. You need a key.\", \"da-DK\": \"Kanen er låst. Du skal bruge en nøgle.\", \"de-DE\": \"Der Schlitten ist abgeschlossen. Du brauchst einen Schlüssel.\", \"nl-NL\": \"De slee zit op slot. Je hebt een sleutel nodig.\", \"fr-FR\": \"Le traîneau est fermé à clé. Il te faut une clé.\", \"es-ES\": \"El trineo está cerrado. Necesitas una llave.\", \"it-IT\": \"La slitta è chiusa a chiave. Ti serve una chiave.\", \"pt-BR\": \"O trenó está trancado. Você precisa de uma chave.\", \"pt-PT\": \"O trenó está trancado. Precisas de uma chave.\", \"ca-ES\": \"El trineu està tancat. Necessites una clau.\", \"gl-ES\": \"O trineo está pechado. Precisas unha chave.\", \"eu-ES\": \"Lera giltzaz itxita dago. Giltza bat behar duzu.\"}",
+                "fields": {
+                 "TEXT": "The sleigh is locked. You need a key."
+                }
+               }
+              }
+             },
+             "next": {
+              "block": {
+               "type": "emkay_adventure_thing",
+               "data": "{\"en-US\": \"A torch lies on the workbench.\", \"da-DK\": \"En lommelygte ligger på arbejdsbordet.\", \"de-DE\": \"Eine Taschenlampe liegt auf der Werkbank.\", \"nl-NL\": \"Er ligt een zaklamp op de werkbank.\", \"fr-FR\": \"Une lampe est posée sur l'établi.\", \"es-ES\": \"Hay una linterna sobre el banco de trabajo.\", \"it-IT\": \"Una torcia è sul banco da lavoro.\", \"pt-BR\": \"Uma lanterna está na bancada.\", \"pt-PT\": \"Uma lanterna está na bancada.\", \"ca-ES\": \"Hi ha una llanterna sobre el banc de treball.\", \"gl-ES\": \"Hai unha lanterna no banco de traballo.\", \"eu-ES\": \"Linterna bat dago lan-mahaian.\"}",
+               "fields": {
+                "ID": "torch",
+                "TEXT": "A torch lies on the workbench.",
+                "PICTURE": "",
+                "TAKE": true,
+                "LIGHT": true,
+                "HIDDEN": false
+               },
+               "inputs": {
+                "NAMES": {
+                 "block": {
+                  "type": "emkay_sentence",
+                  "data": "{\"en-US\": \"the torch\", \"da-DK\": \"lommelygten\", \"de-DE\": \"taschenlampe\", \"nl-NL\": \"zaklamp\", \"fr-FR\": \"lampe\", \"es-ES\": \"linterna\", \"it-IT\": \"torcia\", \"pt-BR\": \"lanterna\", \"pt-PT\": \"lanterna\", \"ca-ES\": \"llanterna\", \"gl-ES\": \"lanterna\", \"eu-ES\": \"linterna\"}",
+                  "fields": {
+                   "TEXT": "the torch"
+                  }
+                 }
+                },
+                "LOOK": {
+                 "block": {
+                  "type": "emkay_adventure_line",
+                  "data": "{\"en-US\": \"An elf's torch, small but bright.\", \"da-DK\": \"En nisselommelygte, lille men klar.\", \"de-DE\": \"Eine Wichteltaschenlampe, klein, aber hell.\", \"nl-NL\": \"Een elfenzaklamp, klein maar fel.\", \"fr-FR\": \"Une lampe de lutin, petite mais brillante.\", \"es-ES\": \"Una linterna de elfo, pequeña pero brillante.\", \"it-IT\": \"Una torcia da elfo, piccola ma luminosa.\", \"pt-BR\": \"Uma lanterna de duende, pequena mas forte.\", \"pt-PT\": \"Uma lanterna de duende, pequena mas forte.\", \"ca-ES\": \"Una llanterna de follet, petita però brillant.\", \"gl-ES\": \"Unha lanterna de elfo, pequena pero brillante.\", \"eu-ES\": \"Iratxo-linterna bat, txikia baina argitsua.\"}",
+                  "fields": {
+                   "TEXT": "An elf's torch, small but bright."
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        },
+        "next": {
+         "block": {
+          "type": "emkay_adventure_room",
+          "data": "{\"en-US\": \"A cold storeroom full of shelves.\", \"da-DK\": \"Et koldt lagerrum fuldt af hylder.\", \"de-DE\": \"Ein kalter Lagerraum voller Regale.\", \"nl-NL\": \"Een koude opslagruimte vol planken.\", \"fr-FR\": \"Une réserve froide pleine d'étagères.\", \"es-ES\": \"Un almacén frío lleno de estanterías.\", \"it-IT\": \"Un magazzino freddo pieno di scaffali.\", \"pt-BR\": \"Um depósito frio cheio de prateleiras.\", \"pt-PT\": \"Uma arrecadação fria cheia de prateleiras.\", \"ca-ES\": \"Un magatzem fred ple de prestatges.\", \"gl-ES\": \"Un almacén frío cheo de andeis.\", \"eu-ES\": \"Apalez betetako biltegi hotz bat.\"}",
+          "fields": {
+           "ID": "storeroom",
+           "TEXT": "A cold storeroom full of shelves.",
+           "PICTURE": "",
+           "DARK": true,
+           "WIN": false
+          },
+          "inputs": {
+           "NAMES": {
+            "block": {
+             "type": "emkay_sentence",
+             "data": "{\"en-US\": \"the storeroom\", \"da-DK\": \"lagerrummet\", \"de-DE\": \"lagerraum\", \"nl-NL\": \"opslagruimte\", \"fr-FR\": \"réserve\", \"es-ES\": \"almacén\", \"it-IT\": \"magazzino\", \"pt-BR\": \"depósito\", \"pt-PT\": \"arrecadação\", \"ca-ES\": \"magatzem\", \"gl-ES\": \"almacén\", \"eu-ES\": \"biltegia\"}",
+             "fields": {
+              "TEXT": "the storeroom"
+             }
+            }
+           },
+           "CONTENTS": {
+            "block": {
+             "type": "emkay_adventure_exit",
+             "data": "{\"en-US\": \"The door leads back to the workshop.\", \"da-DK\": \"Døren fører tilbage til værkstedet.\", \"de-DE\": \"Die Tür führt zurück in die Werkstatt.\", \"nl-NL\": \"De deur leidt terug naar de werkplaats.\", \"fr-FR\": \"La porte ramène à l'atelier.\", \"es-ES\": \"La puerta vuelve al taller.\", \"it-IT\": \"La porta riporta al laboratorio.\", \"pt-BR\": \"A porta leva de volta à oficina.\", \"pt-PT\": \"A porta leva de volta à oficina.\", \"ca-ES\": \"La porta torna al taller.\", \"gl-ES\": \"A porta volve ao obradoiro.\", \"eu-ES\": \"Ateak tailerrera itzultzen da.\"}",
+             "fields": {
+              "TO": "workshop",
+              "TEXT": "The door leads back to the workshop.",
+              "LOCKED": ""
+             },
+             "inputs": {
+              "NAMES": {
+               "block": {
+                "type": "emkay_sentence",
+                "data": "{\"en-US\": \"back\", \"da-DK\": \"tilbage\", \"de-DE\": \"zurück\", \"nl-NL\": \"terug\", \"fr-FR\": \"retour\", \"es-ES\": \"atrás\", \"it-IT\": \"indietro\", \"pt-BR\": \"voltar\", \"pt-PT\": \"voltar\", \"ca-ES\": \"enrere\", \"gl-ES\": \"atrás\", \"eu-ES\": \"atzera\"}",
+                "fields": {
+                 "TEXT": "back"
+                }
+               }
+              }
+             },
+             "next": {
+              "block": {
+               "type": "emkay_adventure_thing",
+               "data": "{\"en-US\": \"A tall shelf stands against the wall.\", \"da-DK\": \"En høj reol står op ad væggen.\", \"de-DE\": \"Ein hohes Regal steht an der Wand.\", \"nl-NL\": \"Er staat een hoge kast tegen de muur.\", \"fr-FR\": \"Une grande étagère est contre le mur.\", \"es-ES\": \"Una estantería alta está contra la pared.\", \"it-IT\": \"Uno scaffale alto è contro il muro.\", \"pt-BR\": \"Uma estante alta está encostada na parede.\", \"pt-PT\": \"Uma estante alta está encostada à parede.\", \"ca-ES\": \"Un prestatge alt està contra la paret.\", \"gl-ES\": \"Un andel alto está contra a parede.\", \"eu-ES\": \"Apal altu bat dago hormaren kontra.\"}",
+               "fields": {
+                "ID": "shelf",
+                "TEXT": "A tall shelf stands against the wall.",
+                "PICTURE": "",
+                "TAKE": false,
+                "LIGHT": false,
+                "HIDDEN": false
+               },
+               "inputs": {
+                "NAMES": {
+                 "block": {
+                  "type": "emkay_sentence",
+                  "data": "{\"en-US\": \"the shelf\", \"da-DK\": \"reolen\", \"de-DE\": \"regal\", \"nl-NL\": \"kast\", \"fr-FR\": \"étagère\", \"es-ES\": \"estantería\", \"it-IT\": \"scaffale\", \"pt-BR\": \"estante\", \"pt-PT\": \"estante\", \"ca-ES\": \"prestatge\", \"gl-ES\": \"andel\", \"eu-ES\": \"apala\"}",
+                  "fields": {
+                   "TEXT": "the shelf"
+                  }
+                 }
+                },
+                "LOOK": {
+                 "block": {
+                  "type": "emkay_adventure_line",
+                  "data": "{\"en-US\": \"Jars of nails, ribbons and buttons.\", \"da-DK\": \"Glas med søm, bånd og knapper.\", \"de-DE\": \"Gläser mit Nägeln, Bändern und Knöpfen.\", \"nl-NL\": \"Potten met spijkers, linten en knopen.\", \"fr-FR\": \"Des bocaux de clous, de rubans et de boutons.\", \"es-ES\": \"Tarros de clavos, cintas y botones.\", \"it-IT\": \"Barattoli di chiodi, nastri e bottoni.\", \"pt-BR\": \"Potes de pregos, fitas e botões.\", \"pt-PT\": \"Frascos de pregos, fitas e botões.\", \"ca-ES\": \"Pots de claus, cintes i botons.\", \"gl-ES\": \"Botes de cravos, cintas e botóns.\", \"eu-ES\": \"Iltze, zinta eta botoi potoak.\"}",
+                  "fields": {
+                   "TEXT": "Jars of nails, ribbons and buttons."
+                  }
+                 }
+                }
+               },
+               "next": {
+                "block": {
+                 "type": "emkay_adventure_thing",
+                 "data": "{\"en-US\": \"A little golden key.\", \"da-DK\": \"En lille gylden nøgle.\", \"de-DE\": \"Ein kleiner goldener Schlüssel.\", \"nl-NL\": \"Een klein gouden sleuteltje.\", \"fr-FR\": \"Une petite clé dorée.\", \"es-ES\": \"Una llavecita dorada.\", \"it-IT\": \"Una piccola chiave d'oro.\", \"pt-BR\": \"Uma chavinha dourada.\", \"pt-PT\": \"Uma chavinha dourada.\", \"ca-ES\": \"Una clau petita daurada.\", \"gl-ES\": \"Unha chave pequena dourada.\", \"eu-ES\": \"Urrezko giltza txiki bat.\"}",
+                 "fields": {
+                  "ID": "key",
+                  "TEXT": "A little golden key.",
+                  "PICTURE": "",
+                  "TAKE": true,
+                  "LIGHT": false,
+                  "HIDDEN": true
+                 },
+                 "inputs": {
+                  "NAMES": {
+                   "block": {
+                    "type": "emkay_sentence",
+                    "data": "{\"en-US\": \"the key\", \"da-DK\": \"nøglen\", \"de-DE\": \"schlüssel\", \"nl-NL\": \"sleutel\", \"fr-FR\": \"clé\", \"es-ES\": \"llave\", \"it-IT\": \"chiave\", \"pt-BR\": \"chave\", \"pt-PT\": \"chave\", \"ca-ES\": \"clau\", \"gl-ES\": \"chave\", \"eu-ES\": \"giltza\"}",
+                    "fields": {
+                     "TEXT": "the key"
+                    }
+                   }
+                  },
+                  "LOOK": {
+                   "block": {
+                    "type": "emkay_adventure_line",
+                    "data": "{\"en-US\": \"It has a tiny star on it.\", \"da-DK\": \"Der er en lillebitte stjerne på den.\", \"de-DE\": \"Ein winziger Stern ist darauf.\", \"nl-NL\": \"Er staat een piepklein sterretje op.\", \"fr-FR\": \"Il y a une minuscule étoile dessus.\", \"es-ES\": \"Tiene una estrella diminuta.\", \"it-IT\": \"C'è una stellina sopra.\", \"pt-BR\": \"Tem uma estrelinha nela.\", \"pt-PT\": \"Tem uma estrelinha.\", \"ca-ES\": \"Hi ha una estrelleta.\", \"gl-ES\": \"Ten unha estreliña.\", \"eu-ES\": \"Izar txiki-txiki bat du.\"}",
+                    "fields": {
+                     "TEXT": "It has a tiny star on it."
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          },
+          "next": {
+           "block": {
+            "type": "emkay_adventure_room",
+            "data": "{\"en-US\": \"Santa's sleigh, packed with presents.\", \"da-DK\": \"Julemandens kane, fyldt med gaver.\", \"de-DE\": \"Der Schlitten des Weihnachtsmanns, voller Geschenke.\", \"nl-NL\": \"De slee van de Kerstman, vol cadeaus.\", \"fr-FR\": \"Le traîneau du père Noël, chargé de cadeaux.\", \"es-ES\": \"El trineo de Papá Noel, cargado de regalos.\", \"it-IT\": \"La slitta di Babbo Natale, piena di regali.\", \"pt-BR\": \"O trenó do Papai Noel, cheio de presentes.\", \"pt-PT\": \"O trenó do Pai Natal, cheio de presentes.\", \"ca-ES\": \"El trineu del Pare Noel, ple de regals.\", \"gl-ES\": \"O trineo do Papá Noel, cargado de agasallos.\", \"eu-ES\": \"Olentzeroren lera, opariz beteta.\"}",
+            "fields": {
+             "ID": "sleigh",
+             "TEXT": "Santa's sleigh, packed with presents.",
+             "PICTURE": "",
+             "DARK": false,
+             "WIN": true
+            },
+            "inputs": {
+             "NAMES": {
+              "block": {
+               "type": "emkay_sentence",
+               "data": "{\"en-US\": \"the sleigh\", \"da-DK\": \"kanen\", \"de-DE\": \"schlitten\", \"nl-NL\": \"slee\", \"fr-FR\": \"traîneau\", \"es-ES\": \"trineo\", \"it-IT\": \"slitta\", \"pt-BR\": \"trenó\", \"pt-PT\": \"trenó\", \"ca-ES\": \"trineu\", \"gl-ES\": \"trineo\", \"eu-ES\": \"lera\"}",
+               "fields": {
+                "TEXT": "the sleigh"
+               }
+              }
+             }
+            },
+            "next": {
+             "block": {
+              "type": "emkay_adventure_rule",
+              "data": "{\"en-US\": \"Behind the jars of buttons you find a little golden key!\", \"da-DK\": \"Bag glassene med knapper finder du en lille gylden nøgle!\", \"de-DE\": \"Hinter den Knopfgläsern findest du einen kleinen goldenen Schlüssel!\", \"nl-NL\": \"Achter de potten met knopen vind je een klein gouden sleuteltje!\", \"fr-FR\": \"Derrière les bocaux de boutons, tu trouves une petite clé dorée !\", \"es-ES\": \"¡Detrás de los tarros de botones encuentras una llavecita dorada!\", \"it-IT\": \"Dietro i barattoli di bottoni trovi una piccola chiave d'oro!\", \"pt-BR\": \"Atrás dos potes de botões você encontra uma chavinha dourada!\", \"pt-PT\": \"Atrás dos frascos de botões encontras uma chavinha dourada!\", \"ca-ES\": \"Darrere els pots de botons trobes una clau petita daurada!\", \"gl-ES\": \"Detrás dos botes de botóns atopas unha chave pequena dourada!\", \"eu-ES\": \"Botoi poten atzean urrezko giltza txiki bat aurkitzen duzu!\"}",
+              "fields": {
+               "VERB": "look",
+               "THING": "shelf",
+               "ON": "",
+               "NEEDS": "",
+               "TEXT": "Behind the jars of buttons you find a little golden key!"
+              },
+              "inputs": {
+               "DO": {
+                "block": {
+                 "type": "emkay_adventure_do",
+                 "fields": {
+                  "ACTION": "show",
+                  "WHAT": "key"
+                 },
+                 "next": {
+                  "block": {
+                   "type": "emkay_adventure_do",
+                   "fields": {
+                    "ACTION": "remember",
+                    "WHAT": "key found"
+                   }
+                  }
+                 }
+                }
+               }
+              },
+              "next": {
+               "block": {
+                "type": "emkay_adventure_rule",
+                "data": "{\"en-US\": \"The key fits. Click – the sleigh is unlocked!\", \"da-DK\": \"Nøglen passer. Klik – kanen er låst op!\", \"de-DE\": \"Der Schlüssel passt. Klick – der Schlitten ist offen!\", \"nl-NL\": \"De sleutel past. Klik – de slee is open!\", \"fr-FR\": \"La clé va. Clic – le traîneau est ouvert !\", \"es-ES\": \"La llave encaja. Clic: ¡el trineo está abierto!\", \"it-IT\": \"La chiave entra. Clic: la slitta è aperta!\", \"pt-BR\": \"A chave serve. Clique – o trenó está aberto!\", \"pt-PT\": \"A chave serve. Clique – o trenó está aberto!\", \"ca-ES\": \"La clau hi entra. Clic: el trineu és obert!\", \"gl-ES\": \"A chave encaixa. Clic: o trineo está aberto!\", \"eu-ES\": \"Giltza sartzen da. Klik – lera irekita dago!\"}",
+                "fields": {
+                 "VERB": "use",
+                 "THING": "key",
+                 "ON": "sleigh",
+                 "NEEDS": "",
+                 "TEXT": "The key fits. Click – the sleigh is unlocked!"
+                },
+                "inputs": {
+                 "DO": {
+                  "block": {
+                   "type": "emkay_adventure_do",
+                   "fields": {
+                    "ACTION": "remember",
+                    "WHAT": "sleigh open"
+                   }
+                  }
+                 }
+                },
+                "next": {
+                 "block": {
+                  "type": "emkay_adventure_hint",
+                  "data": "{\"en-US\": \"The storeroom is dark. Is there a light in the workshop?\", \"da-DK\": \"Lagerrummet er mørkt. Er der lys i værkstedet?\", \"de-DE\": \"Der Lagerraum ist dunkel. Gibt es Licht in der Werkstatt?\", \"nl-NL\": \"De opslagruimte is donker. Is er licht in de werkplaats?\", \"fr-FR\": \"La réserve est sombre. Y a-t-il de la lumière dans l'atelier ?\", \"es-ES\": \"El almacén está oscuro. ¿Hay luz en el taller?\", \"it-IT\": \"Il magazzino è buio. C'è luce nel laboratorio?\", \"pt-BR\": \"O depósito está escuro. Tem luz na oficina?\", \"pt-PT\": \"A arrecadação está escura. Há luz na oficina?\", \"ca-ES\": \"El magatzem és fosc. Hi ha llum al taller?\", \"gl-ES\": \"O almacén está escuro. Hai luz no obradoiro?\", \"eu-ES\": \"Biltegia iluna dago. Ba al dago argirik tailerrean?\"}",
+                  "fields": {
+                   "TEXT": "The storeroom is dark. Is there a light in the workshop?",
+                   "UNTIL": "torch"
+                  },
+                  "next": {
+                   "block": {
+                    "type": "emkay_adventure_hint",
+                    "data": "{\"en-US\": \"Look at the shelf in the storeroom.\", \"da-DK\": \"Kig på reolen i lagerrummet.\", \"de-DE\": \"Untersuche das Regal im Lagerraum.\", \"nl-NL\": \"Bekijk de kast in de opslagruimte.\", \"fr-FR\": \"Regarde l'étagère dans la réserve.\", \"es-ES\": \"Mira la estantería del almacén.\", \"it-IT\": \"Guarda lo scaffale nel magazzino.\", \"pt-BR\": \"Olhe a estante no depósito.\", \"pt-PT\": \"Olha para a estante na arrecadação.\", \"ca-ES\": \"Mira el prestatge del magatzem.\", \"gl-ES\": \"Mira o andel do almacén.\", \"eu-ES\": \"Begiratu biltegiko apala.\"}",
+                    "fields": {
+                     "TEXT": "Look at the shelf in the storeroom.",
+                     "UNTIL": "key"
+                    },
+                    "next": {
+                     "block": {
+                      "type": "emkay_adventure_hint",
+                      "data": "{\"en-US\": \"Use the key on the sleigh.\", \"da-DK\": \"Brug nøglen på kanen.\", \"de-DE\": \"Benutze den Schlüssel am Schlitten.\", \"nl-NL\": \"Gebruik de sleutel op de slee.\", \"fr-FR\": \"Utilise la clé sur le traîneau.\", \"es-ES\": \"Usa la llave en el trineo.\", \"it-IT\": \"Usa la chiave sulla slitta.\", \"pt-BR\": \"Use a chave no trenó.\", \"pt-PT\": \"Usa a chave no trenó.\", \"ca-ES\": \"Fes servir la clau al trineu.\", \"gl-ES\": \"Usa a chave no trineo.\", \"eu-ES\": \"Erabili giltza leran.\"}",
+                      "fields": {
+                       "TEXT": "Use the key on the sleigh.",
+                       "UNTIL": "sleigh open"
+                      }
+                     }
+                    }
+                   }
+                  }
+                 }
+                }
+               }
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ }
+}

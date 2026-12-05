@@ -1,0 +1,112 @@
+{
+ "format": 1,
+ "id": "the-elves-workshop",
+ "start": "workshop",
+ "win": "sleigh",
+ "music": {
+  "style": "waltz",
+  "volume": 0.3
+ },
+ "win_music": {
+  "style": "polka",
+  "volume": 0.4
+ },
+ "rooms": {
+  "workshop": {
+   "exits": {
+    "way1": {
+     "to": "storeroom"
+    },
+    "way2": {
+     "to": "sleigh",
+     "locked": "sleigh-open",
+     "locked_say": "locked_workshop_way2"
+    }
+   }
+  },
+  "storeroom": {
+   "exits": {
+    "way1": {
+     "to": "workshop"
+    }
+   },
+   "dark": true
+  },
+  "sleigh": {
+   "exits": {}
+  }
+ },
+ "items": {
+  "torch": {
+   "in": "workshop",
+   "at": [
+    400,
+    390,
+    120
+   ],
+   "take": true,
+   "light": true
+  },
+  "shelf": {
+   "in": "storeroom",
+   "at": [
+    267,
+    390,
+    120
+   ]
+  },
+  "key": {
+   "in": "storeroom",
+   "at": [
+    533,
+    390,
+    120
+   ],
+   "take": true,
+   "hidden": true
+  }
+ },
+ "actions": [
+  {
+   "look": "shelf",
+   "show": [
+    "key"
+   ],
+   "set": [
+    "key-found"
+   ],
+   "unless": "key-found",
+   "say": "rule_4"
+  },
+  {
+   "use": "key",
+   "set": [
+    "sleigh-open"
+   ],
+   "unless": "sleigh-open",
+   "say": "rule_5",
+   "on": "workshop.way2",
+   "room": "workshop"
+  }
+ ],
+ "hints": [
+  {
+   "say": [
+    "hint_6"
+   ],
+   "unless": "has:torch"
+  },
+  {
+   "say": [
+    "hint_7"
+   ],
+   "unless": "has:key"
+  },
+  {
+   "say": [
+    "hint_8"
+   ],
+   "unless": "sleigh-open"
+  }
+ ]
+}

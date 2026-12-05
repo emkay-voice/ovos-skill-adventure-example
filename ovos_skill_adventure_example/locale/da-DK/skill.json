@@ -1,0 +1,8 @@
+{
+  "name": "The elves' workshop",
+  "description": "A little voice adventure made of blocks: find the key to Santa's sleigh. Rooms, things, rules and hints – played by the adventure skill.",
+  "examples": [
+    "Nu spiller vi Nisseværkstedet"
+  ],
+  "icon": "icon.svg"
+}
