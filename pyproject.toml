@@ -27,4 +27,4 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-adventure-examp
 packages = ["ovos_skill_adventure_example"]
 
 [tool.setuptools.package-data]
-ovos_skill_adventure_example = ["locale/**/*"]
+ovos_skill_adventure_example = ["locale/**/*", "media/*", "faces/*", "*.json"]
