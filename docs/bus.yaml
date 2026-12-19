@@ -1,0 +1,13 @@
+# The bus messages this skill sends and hears – made by Emkay Blocks from the skill's blocks,
+# read by the Emkay technical manual (emkay.ai/technical-manual).
+# Format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  "ovos.adventure.register":
+    when: "hand the adventure to the adventure skill (ovos-skill-adventure), which plays it"
+  "ovos.adventure.unregister":
+    when: "its adventure goes when the skill does"
+
+listens:
+  "ovos.adventure.discover":
+    does: "hand the adventure to the adventure skill (ovos-skill-adventure), which plays it"
